@@ -15,11 +15,8 @@
 <tt><b>Shell</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fish</tt><br>
 <tt><b>Terminal</b>&nbsp;&nbsp;&nbsp;Rex</tt><br>
 <tt><b>Web</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://super-yojan.dev">super-yojan.dev</a></tt><br>
-<tt><b>GitHub</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Super-Yojan">github.com/Super-Yojan</a></tt><br>
-<tt><b>Field log</b>&nbsp;&nbsp;<a href="https://super-yojan.dev/field-log">super-yojan.dev/field-log</a></tt>
+<tt><b>GitHub</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Super-Yojan">github.com/Super-Yojan</a></tt>
 
 <br clear="left">
 
 Hi, I'm Yojan Gautam, an engineer, filmmaker and DJ. Right now I'm building Terra, a small rover chassis, and Zorvane, a world for it to fail in safely. I write and film the process as I go, and some nights I play records.
-
-The field log is where I write and film the process: [super-yojan.dev/field-log](https://super-yojan.dev/field-log)
